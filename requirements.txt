@@ -25,7 +25,7 @@ detect-installer==0.2.1
 dnspython==2.9.2
 dotenv==0.9.9
 email-validator==2.4.0
-fastapi==0.165.0
+fastapi[standard]==0.165.0
 fastapi-cli==0.0.34
 fastapi-cloud-cli==0.28.1
 fastar==0.12.0

@@ -3,7 +3,7 @@ name = "lutugo-backend"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
-  "fastapi==0.165.0",
+  "fastapi[standard]==0.165.0",
   "pydantic==2.14.4",
   "pydantic-settings==2.16.3",
   "pymongo==4.20.1",
@@ -36,3 +36,13 @@ asyncio_mode = "auto"
 pythonpath = ["."]
 testpaths = ["tests"]
 addopts = "--strict-markers --cov=app --cov-report=term-missing --cov-fail-under=85"
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "app*",
+    "data*",
+    "admin*",
+    "routes*",
+    "database*",
+    "secutiry*"
+]

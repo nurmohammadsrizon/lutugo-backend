@@ -1,0 +1,6 @@
+admin
+app
+data
+database
+routes
+secutiry
