@@ -1,0 +1,1 @@
+"""LutuGo application package."""

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+!.env.production.example
+.git
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+uploads
+secrets
+tests
